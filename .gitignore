@@ -1,0 +1,22 @@
+# === 全部数据与模型文件（根本不需要版本控制的庞然大物） ===
+data/
+models/
+outputs/
+
+# 如果将来有必须用 Git 管理的小文件（如结果表格），用 ! 取消忽略
+# 例如：!outputs/表5-1_所有模型测试集性能汇总.csv
+
+# === Python 相关 ===
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# === 系统与编辑器 ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
